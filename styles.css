@@ -1,0 +1,419 @@
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap');
+
+/* --- CSS Variables --- */
+:root {
+    --primary-text: #333333;
+    --secondary-text: #5a5a5a;
+    --accent-color: #3498db;
+    --accent-hover: #2980b9;
+    --bg-color: #fdfdfd;
+    --bg-alt-color: #f4f6f8;
+    --border-color: #e2e8f0;
+    --font-family: 'Merriweather', serif;
+    --heading-font-family: 'Inter', sans-serif;
+}
+
+/* --- General Reset & Base Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.7;
+    color: var(--primary-text);
+    background-color: var(--bg-color);
+    font-size: 17px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+    margin-bottom: 0.8em;
+    font-weight: 700;
+    line-height: 1.3;
+    font-family: var(--heading-font-family);
+}
+
+h1 { font-size: 2.8rem; }
+h2 { font-size: 2.2rem; }
+h3 { font-size: 1.6rem; }
+h4 { font-size: 1.3rem; }
+
+p {
+    margin-bottom: 1.5em;
+    color: var(--secondary-text);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Header & Navigation --- */
+.site-header {
+    background-color: rgba(253, 253, 253, 0.8);
+    border-bottom: 1px solid var(--border-color);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--primary-text);
+    font-family: var(--heading-font-family);
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.main-nav a {
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    font-family: var(--heading-font-family);
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--accent-color);
+    border-bottom-color: var(--accent-color);
+}
+
+
+/* --- Main Content Layout --- */
+.main-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 50px 0;
+}
+
+@media (min-width: 992px) {
+    .main-layout {
+        grid-template-columns: 3fr 1fr;
+    }
+}
+
+/* --- Hero Section (Homepage) --- */
+.hero {
+    background-color: var(--bg-alt-color);
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 50px;
+}
+
+.hero h1 {
+    color: var(--primary-text);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* --- Blog Post Grid --- */
+.articles-section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+}
+
+@media (min-width: 768px) {
+    .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.article-card {
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.article-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+}
+
+.article-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.article-card-content {
+    padding: 30px;
+}
+
+.article-card-content h3 {
+    margin-top: 0;
+}
+
+.article-card-content h3 a {
+    text-decoration: none;
+    color: var(--primary-text);
+}
+
+.read-more-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-family: var(--heading-font-family);
+}
+
+.read-more-btn:hover {
+    background-color: var(--accent-hover);
+    color: white;
+}
+
+
+/* --- Sidebar --- */
+.sidebar-widget {
+    background-color: var(--bg-alt-color);
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.sidebar-widget h4 {
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.sidebar-widget ul {
+    list-style: none;
+}
+
+.sidebar-widget ul li {
+    margin-bottom: 15px;
+}
+
+.sidebar-widget ul li a {
+    font-weight: 700;
+    font-family: var(--heading-font-family);
+    font-size: 1rem;
+}
+
+/* --- Footer --- */
+.site-footer {
+    background-color: #2d3748;
+    color: #a0aec0;
+    padding: 50px 0;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.footer-links a {
+    color: #a0aec0;
+    font-family: var(--heading-font-family);
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+/* --- Article Page --- */
+.article-full header {
+    margin-bottom: 35px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 25px;
+}
+
+.article-meta {
+    color: var(--secondary-text);
+    font-size: 0.95rem;
+    margin-top: -20px;
+}
+
+.article-content ul, .article-content ol {
+    margin-left: 25px;
+    margin-bottom: 1.5em;
+}
+
+.article-content li {
+    margin-bottom: 0.8em;
+}
+
+.article-content img.inline-image {
+    border-radius: 12px;
+    margin: 35px 0;
+}
+
+/* --- Call to Action (CTA) --- */
+.cta-section {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 50px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 50px 0;
+}
+.cta-section h2 {
+    color: white;
+}
+.cta-section p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: white;
+    color: var(--accent-color);
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: transform 0.2s ease, background-color 0.2s;
+    font-family: var(--heading-font-family);
+}
+
+.cta-btn:hover {
+    transform: scale(1.05);
+    background-color: #f0f0f0;
+    color: var(--accent-hover);
+}
+
+/* --- Offers Page --- */
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+
+.offer-card {
+    background: var(--bg-alt-color);
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.offer-card:hover {
+    box-shadow: 0 10px 15px rgba(0,0,0,0.08);
+    transform: translateY(-5px);
+}
+
+.offer-card img {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+    margin: 0 auto 20px;
+}
+
+/* --- Contact Page --- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form label {
+    font-weight: 700;
+    font-family: var(--heading-font-family);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: var(--font-family);
+    font-size: 1rem;
+    background-color: var(--bg-alt-color);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 180px;
+}
+
+.contact-form button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: var(--heading-font-family);
+}
+
+.contact-form button:hover {
+    background-color: var(--accent-hover);
+}

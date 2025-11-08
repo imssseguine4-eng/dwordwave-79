@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-Nous - FlowPress</title>
+    <meta name="description" content="Contactez l'équipe de FlowPress. Vos commentaires, questions et suggestions sur les spéciaux des supermarchés sont les bienvenus.">
+    <meta name="keywords" content="contactez-nous, nous joindre, commentaires, contact blog supermarché">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">FlowPress</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="offers.html">Offres</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="main-layout">
+            <div class="content-area">
+                <h1>Contactez-Nous</h1>
+                <p>Vous avez une question, une suggestion ou un commentaire pour nous? On adorerait vous lire! N'hésitez pas à utiliser le formulaire ci-dessous pour nous envoyer un petit mot. On fait de notre mieux pour répondre à tout le monde aussi vite que possible.</p>
+                
+                <form class="contact-form" action="#" method="POST">
+                    <label for="name">Votre Nom</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Votre Courriel</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Sujet</label>
+                    <input type="text" id="subject" name="subject" required>
+
+                    <label for="message">Votre Message</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">Envoyer le Message</button>
+                </form>
+
+            </div>
+            <aside class="sidebar">
+                <div class="sidebar-widget">
+                    <h4>Trouvez les Aubaines Directement</h4>
+                    <p>Vous cherchez quelque chose de précis? Visitez <a href="https://risij.co.za/">risij.co.za</a> pour parcourir les dernières circulaires et catalogues de vos magasins préférés.</p>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p>&copy; 2024 FlowPress – Tous droits réservés</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="offers.html">Offres</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
